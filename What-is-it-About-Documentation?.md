@@ -1,7 +1,7 @@
 # What is it About Documentation?
 I mean, could someone please explain, why do so many people freak out when asked to **_document_** their code?
 
-`OK, yes, this is more of a personal rant than anything else. So sue me.`
+`OK, yes, this is one of those [personal rants](https://github.com/QuantumTux/Effluvia/wiki#welcome-to-effluvia-wiki). So sue me.`
 
 ## It's Not Hard
 If you look at my code, pretty much everything has a somewhat-standard documentation header. It says a few words about what the tool does, gives requirements, usually has some design notes about limits or corner-cases or weirdness I encountered, mentions any glaring deficiencies I might know about but haven't yet addressed, lists other things I might need to do in the code, and contains a change log.
