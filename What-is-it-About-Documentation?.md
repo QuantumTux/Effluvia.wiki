@@ -40,7 +40,7 @@ Rather than considering it the mark of a professional, he thought of documentati
 At least he recognized the need for documentation, I suppose.
 
 # Lack of Documentation is NOT a Sign of Skill
-I've worked with a lot of people who wrote code to one extent or another. Some were full-on C programmers, some wrote shell scripts to automate chores, some were like me and landed in the space between those two places.
+I've worked with a lot of people who wrote code to one extent or another. Some were full-on C++ programmers, some wrote shell scripts to automate chores, some were like me and landed in the space between those two places.
 
 Some didn't document their code. No comments, nothing except maybe their initials at the top. In every language, I saw the same things: complex logic further clouded with obscure variable names, return codes ignored, no or poor exception handling, ineffective or non-existent code management, an avoidance of standard (for the platform/environment) tools in favor of re-inventing wheels (so the re-inventor could exert further control), _etc_.
 
