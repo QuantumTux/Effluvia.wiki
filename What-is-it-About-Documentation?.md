@@ -42,7 +42,7 @@ At least he recognized the need for documentation, I suppose.
 # Lack of Documentation is NOT a Sign of Skill
 I've worked with a lot of people who wrote code to one extent or another. Some were full-on C++ programmers, some wrote shell scripts to automate chores, some were like me and landed in the space between those two places.
 
-Some didn't document their code. No comments, nothing except maybe their initials at the top. In every language, I saw the same things: needlessly complex logic further clouded with obscure variable names, return codes ignored/no or poor exception handling, ineffective or non-existent code management, an avoidance of standard (for the platform/environment) tools in favor of re-inventing wheels (so the re-inventor could exert further obfuscate), _etc_.
+Some didn't document their code. No comments, nothing except maybe their initials at the top. In every language, I saw the same things: needlessly complex logic further clouded with obscure variable names, return codes ignored/no or poor exception handling, ineffective or non-existent code management, an avoidance of standard (for the platform/environment) tools in favor of re-inventing wheels (so the re-inventor could further obfuscate), _etc_.
 
 I came to understand those people were joined by one other attribute. They all viewed the obscurity, the lack of technical documentation, of their work as "job security". An AIX admin in an SAP environment said it plainly: `If no one else can understand this, then they can't afford to get rid of me` (And yes, it's a **direct quote** as best I remember it)
 
