@@ -34,10 +34,10 @@ So I kept using BASH, because it worked fairly consistently across RHEL versions
 
 The other issue was that so many of my tools worked by extracting information that was, generally, readily-available _via_ OS-provided executable tools (for example, **ethtool**, **ip**, **route**, **sysctl**, _etc_). In contrast, Python often didn't have modules with a substantially-equivalent functionality.
 
-As a result, when I looked as re-implementing my tools in Python v3, I found I would spend a lot of time using **os.exec()** and friends and parsing the output. Which is what I was already doing in BASH, without having to worry about the effects of Python version variations across our insanely-backleveled environment.
+As a result, when I looked at re-implementing my tools in Python v3, I found I would spend a lot of time using **os.exec()** and friends, and parsing the output. Which is what I was already doing in BASH, without having to worry about the effects of Python version variations across our insanely-backleveled environment.
 
-And, personally, my opinion is that if all Python going to do is invoke some executables and parse, then that's a waste of Python. Never mind the overhead of loading the interpreter; it turns Python into... well... BASH. Again, I don't see the advantage to doing that - it just increases tech debt.
+Personally, my opinion is that if all Python going to do is invoke some executables and parse, then that's a waste of Python. Never mind the overhead of loading the interpreter; it turns Python into... well... BASH. I don't see the advantage to doing that - it just increases tech debt.
 
 # Bottom Line
 
-I really like well-written Python. I'm glad Python v3 has settled some long-standing Pythonic issues (although I still would like to see support for **case**). And I look forward to the day when there's a **_supported_** suite of modules that let me finally re-implement my tools in native Python without having to constantly **os.exec()**.
+I really like well-written Python. I'm glad Python v3 has settled some long-standing Pythonic issues (although the curmudgeon in me still would like to see support for **case**). And I look forward to the day when there's a **_supported_** suite of modules that let me finally re-implement my tools in native Python without having to constantly **os.exec()**.
