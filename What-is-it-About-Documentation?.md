@@ -46,6 +46,6 @@ Some didn't document their code. No comments, nothing except maybe their initial
 
 I came to understand those people were joined by one other attribute. They all viewed the obscurity, the lack of technical documentation, of their work as "job security". An AIX admin in an SAP environment said it plainly: `If no one else can understand this, then they can't afford to get rid of me` (And yes, it's a **direct quote** as best I remember it)
 
-That's not the attitude of a skilled professional. At best, that's an inexperienced person who has yet to comprehend the value of technical communication; if so, then they'll be responsive to requests to adapt and communicate.
+That's not the attitude of a skilled professional. Charitably, that's an inexperienced person who has yet to comprehend the value of technical communication; if so, then they'll be responsive to requests to adapt and communicate.
 
 However, at worst, it indicates an unskilled hack who's bamboozled their employer (and, probably, a technical leadership blind to the scam). This sort of person actively resists, or is openly hostile to, the idea of documenting their code and participating in effective technical communication; instead, they devote at least as much time and effort to politicking management into letting them get away with it. If that's the case, then it's a place no professional wants to remain.
