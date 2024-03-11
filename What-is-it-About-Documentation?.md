@@ -40,11 +40,15 @@ Rather than considering it the mark of a professional, he thought of documentati
 At least he recognized the need for documentation, I suppose.
 
 # Lack of Documentation is NOT a Sign of Skill
+I want to stress that the focus of my comments (OK, `rant`) concerns coding for use in a **_enterprise_** environment; what the lone sysadmin does in the privacy of their own personal hobby servers is not my concern.
+
 I've worked with a lot of people who wrote code to one extent or another. Some were full-on C++ programmers, some wrote shell scripts to automate chores, some were like me and landed in the space between those two places.
 
-Some didn't document their code. No comments, nothing except maybe their initials at the top. In every language, I saw the same things: needlessly complex logic further clouded with obscure variable names, return codes ignored/no or poor exception handling, ineffective or non-existent code management, an avoidance of standard (for the platform/environment) tools in favor of re-inventing wheels (so the re-inventor could further obfuscate), _etc_.
+Some didn't document their code. No comments, nothing except maybe their initials at the top.
 
-I came to understand those people were joined by one other attribute. They all viewed the obscurity, the lack of technical documentation, of their work as "job security". An AIX admin in an SAP environment said it plainly: `If no one else can understand this, then they can't afford to get rid of me` (And yes, it's a **direct quote** as best I remember it)
+Among those, it was a deliberate goal for more than a few. Over time, I noticed patterns. In every language, I saw the same things: needlessly complex logic further clouded with obscure variable names, return codes ignored/no or poor exception handling, ineffective or non-existent code management, an avoidance of standard (for the platform/environment) tools in favor of re-inventing wheels (so the re-inventor could further obfuscate), _etc_.
+
+I came to understand the people in the subset were joined by one other attribute. They all viewed the obscurity, the lack of technical documentation, of their work as "job security". An AIX admin in an SAP environment said it plainly: `If no one else can understand this, then they can't afford to get rid of me` (And yes, it's a **direct quote** as best I remember it)
 
 That's not the attitude of a skilled professional. Charitably, that's an inexperienced person who has yet to comprehend the value of technical communication; if so, then they'll be responsive to requests to adapt and communicate.
 
