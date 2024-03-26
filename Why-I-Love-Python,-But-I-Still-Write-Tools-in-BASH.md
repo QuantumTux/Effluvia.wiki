@@ -36,7 +36,7 @@ The other issue was that so many of my tools worked by extracting information th
 
 As a result, when I looked at re-implementing my tools in Python v3, I found I would spend a lot of time using **os.exec()** and friends, and parsing the output. Which is what I was already doing in BASH, without having to worry about the effects of Python version variations across our insanely-backleveled environment.
 
-Personally, my opinion is that if all Python going to do is invoke some executables and parse, then that's a waste of Python. Never mind the overhead of loading the interpreter; it turns Python into... well... BASH. I don't see the advantage to doing that - it just increases tech debt.
+Personally, my opinion is that if all Python is going to do is invoke some executables and parse, then that's a waste of Python. Never mind the overhead of loading the interpreter; it turns Python into... well... BASH. I don't see the advantage to doing that - it just increases tech debt.
 
 # Bottom Line
 
