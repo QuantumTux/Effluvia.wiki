@@ -26,3 +26,5 @@ That attitude is aided and abetted by restrictive licensing agreements, claims o
 But these machines are used to accuse people of crimes, and potentially put them in prison. Something more than "trust us" is needed.
 
 `I speak of rights. A machine has none. A man must. My client has the right to face his accuser, and if you do not grant him that right, you have brought us down to the level of the machine. Indeed, you have elevated that machine above us.`
+
+**Just because the computer says it does not make it true.**
