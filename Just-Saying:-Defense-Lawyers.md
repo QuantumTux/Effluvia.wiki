@@ -4,15 +4,6 @@ Every defense lawyer in the US ought to be **required** to watch four minutes of
 
 A clip of the relevant portion is [available on YouTube](https://www.youtube.com/watch?v=CVfFWs4BKBE). The critical part runs from the start of the clip to **3:50**.
 
-# Modern References
-
-* [Court-ordered Code Review of Draeger Reveals Bugs](https://arstechnica.com/tech-policy/2009/05/buggy-breathalyzer-code-reflects-importance-of-source-review/)
-* [Intoxilyzer 5000 Questions in VA](https://www.thenewspaper.com/news/27/2727.asp)
-* [Hundreds of Convictions Thrown Out in DC - Faulty Intoxilyzer](https://www.thenewspaper.com/news/33/3361.asp)
-* [Ohio Supreme Court Questions Accuracy of Intoxilyzer 8000](https://www.thenewspaper.com/news/45/4533.asp)
-* [GA Supreme Court Supports Appelant Demand for Source Code](https://www.thenewspaper.com/news/46/4640.asp)
-* [NC Criminal Law Blog: Breathalyzer Source Code](https://nccriminallaw.sog.unc.edu/breathalyzer-source-code/)
-
 # Why It Is Important
 
 I've no love for drunk drivers. I see them as dangerously selfish; they put us all at risk. I'm all for dealing with them appropriately.
@@ -28,3 +19,12 @@ But these machines are used to accuse people of crimes, and potentially put them
 `I speak of rights. A machine has none. A man must. My client has the right to face his accuser, and if you do not grant him that right, you have brought us down to the level of the machine. Indeed, you have elevated that machine above us.`
 
 **Just because the computer says it does not make it true.**
+
+# Modern References
+
+* [Court-ordered Code Review of Draeger Reveals Bugs](https://arstechnica.com/tech-policy/2009/05/buggy-breathalyzer-code-reflects-importance-of-source-review/)
+* [Intoxilyzer 5000 Questions in VA](https://www.thenewspaper.com/news/27/2727.asp)
+* [Hundreds of Convictions Thrown Out in DC - Faulty Intoxilyzer](https://www.thenewspaper.com/news/33/3361.asp)
+* [Ohio Supreme Court Questions Accuracy of Intoxilyzer 8000](https://www.thenewspaper.com/news/45/4533.asp)
+* [GA Supreme Court Supports Appelant Demand for Source Code](https://www.thenewspaper.com/news/46/4640.asp)
+* [NC Criminal Law Blog: Breathalyzer Source Code](https://nccriminallaw.sog.unc.edu/breathalyzer-source-code/)
