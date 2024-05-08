@@ -28,3 +28,5 @@ But these machines are used to accuse people of crimes, and potentially put them
 * [Ohio Supreme Court Questions Accuracy of Intoxilyzer 8000](https://www.thenewspaper.com/news/45/4533.asp)
 * [GA Supreme Court Supports Appelant Demand for Source Code](https://www.thenewspaper.com/news/46/4640.asp)
 * [NC Criminal Law Blog: Breathalyzer Source Code](https://nccriminallaw.sog.unc.edu/breathalyzer-source-code/)
+* [Teacher's aide in mess gets judge's apology](https://barkbarkwoofwoof.com/2004/06/going-overboard)
+* [History News Network: Go Directly To Jail](https://historynewsnetwork.org/blog/6040)
