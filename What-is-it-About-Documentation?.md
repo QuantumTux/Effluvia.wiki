@@ -3,6 +3,8 @@ I mean, could someone please explain, why do so many people freak out when asked
 
 `OK, yes, this is one of those personal rants. So sue me.`
 
+I want to stress that the focus of my comments (OK, `rant`) concerns coding for use in an **_enterprise_** environment; what the lone sysadmin does in the privacy of their own personal hobby servers is not my concern.
+
 ## It's Not Hard
 If you look at my code, pretty much everything has a somewhat-standard documentation header. It says a few words about what the tool does, gives requirements, usually has some design notes about limits or corner-cases or weirdness I encountered, mentions any glaring deficiencies I might know about but haven't yet addressed, lists other things I might need to do in the code, and contains a change log.
 
@@ -40,8 +42,6 @@ Rather than considering it the mark of a professional, he thought of documentati
 At least he recognized the need for documentation, I suppose.
 
 # Lack of Documentation is NOT a Sign of Skill
-I want to stress that the focus of my comments (OK, `rant`) concerns coding for use in a **_enterprise_** environment; what the lone sysadmin does in the privacy of their own personal hobby servers is not my concern.
-
 I've worked with a lot of people who wrote code to one extent or another. Some were full-on C++ programmers, some wrote shell scripts to automate chores, some were like me and landed in the space between those two places.
 
 Some didn't document their code. No comments, nothing except maybe their initials at the top.
