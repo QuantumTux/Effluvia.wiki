@@ -22,7 +22,7 @@ First, the environment where I started developing some of my tools originally co
 
 Even once newer RHEL appeared and started to provide Python v3, due to intransigence from our upper management, we still had an environment with (at peak) N-4 RHEL versions. So I couldn't write in Python v3 and have it run on older systems, and the divergence of modules, and versions of modules, across the environment as a whole made it impossible to maintain a coherent Python codebase for a given tool. Basically, I would have ended up with a bespoke set of tools for every RHEL version.
 
-Yes, eventually, after system breaches and hardware failures made it impossible for upper management to ignore the exorbitant costs of running N-4 RHEL versions, we finally (about the time RHEL v7 appeared) got rid of everything prior to RHEL v5. However, by then, I'd already implemented the vast majority of my tools using BASH, and I didn't have the cycles to go back and re-implement in Python. And that was still N-3 versions of RHEL, but at least they all supported Python v3.
+Yes, eventually, after system breaches and hardware failures made it impossible for upper management to ignore the exorbitant costs of running N-4 RHEL versions, we finally (about the time RHEL v7 appeared) got rid of everything prior to RHEL v5. However, by then, I'd already implemented the vast majority of my tools using BASH, and I didn't have the cycles to go back and re-implement in Python. And that was still N-2 versions of RHEL, but at least they all supported Python v3.
 
 Which brings me back to the module problem.
 
