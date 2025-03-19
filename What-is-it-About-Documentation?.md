@@ -28,7 +28,7 @@ Well-written comments don't explain **what** your code does - they explain **why
 Plain language is fine; no one expects comments in [iambic pentameter](https://en.wikipedia.org/wiki/Iambic_pentameter).
 
 # What Is The Problem With Communicating?
-Most of my tools have a `Help` screen; it gets displayed when the tool is invoked with a **-h** parameter. I usually take the time make it look similar to a **man** page, and make it readable using some basic formatting, screen colors and highlighting - again, it's for my fellow humans and, really, not that hard (hint: I use a standard template).
+Most of my tools have a `Help` screen; it gets displayed when the tool is invoked with a **-h** parameter. I usually take the time to make it look similar to a **man** page, and make it readable using some basic formatting, screen colors and highlighting - again, it's for my fellow humans and, really, not that hard (hint: I use a standard template).
 
 A few years ago, I worked with a guy who thought himself so clever for coming up with:
 > I'll put the text of my 'Help' screen in a block of comments, and I'll make each line start with '# HELP' so I can **grep** my script and get those lines and use **awk** to chop off the leading text.
